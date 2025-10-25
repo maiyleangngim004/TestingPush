@@ -1,0 +1,5 @@
+Set:
+- unordered
+- unchangeable
+- unindexed
+- do not allow duplicate
